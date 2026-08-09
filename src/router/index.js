@@ -25,14 +25,18 @@ const routes = [
     component: () => import('../views/CompetitionsView.vue')
   },
   {
-    path: '/schedule',
-    name: 'Schedule',
+    path: '/calendar',
+    name: 'Calendar',
     component: () => import('../views/ScheduleView.vue')
   },
   {
     path: '/faq',
     name: 'FAQ',
     component: () => import('../views/FAQ.vue')
+  },
+  {
+    path: '/schedule',
+    redirect: '/calendar'
   }
 ]
 

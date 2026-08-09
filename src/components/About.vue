@@ -19,20 +19,11 @@
             </h1>
 
             <p class="about-intro" data-aos="fade-up" data-aos-duration="700">
-              Garden State Speedskating (GSS) offers a year-round speedskating program for beginners
-              to nationally competing athletes in the greater New Jersey, New York metropolitan area,
-              and eastern Pennsylvania area. Our skaters are aged from 5 through 70+.
+              Garden State Speedskating (GSS) is a year-round short track speed skating club serving the greater New Jersey, New York metropolitan, and eastern Pennsylvania regions. We offer programs for skaters of all ages and abilities, with members ranging in age from 5 to over 70.
             </p>
 
             <p class="about-desc" data-aos="fade-up" data-aos-duration="700">
-              <strong>Garden State Speedskating ("GSS")</strong> was founded in 1978 by parents and
-              friends of speed skating to foster its growth through coaching and instruction for club
-              members of all ages and abilities — and to provide a development hub for future champion
-              skaters. Initially called Metropolitan Speed Skating Association, after few lean years and
-              a name change to Garden State Speed Skating Club in 1992, it is today one of the largest
-              speedskating clubs on the east coast. GSS is a member of the Middle Atlantic Skating
-              Association ("MASA"), covering CT, NJ and lower NY — a regional association under
-              US Speedskating ("USS").
+              Founded in 1978 by parents and speed skating enthusiasts, GSS has provided quality coaching, structured training, and a supportive club community for nearly five decades. Originally established as the Metropolitan Speed Skating Association, the club was renamed Garden State Speedskating in 1992 and has since grown into one of the East Coast's most established speed skating organizations. GSS is affiliated with US Speedskating (USS) through the Middle Atlantic Skating Association (MASA), the regional governing body for Connecticut, New Jersey, and southern New York.
             </p>
 
             <div class="nonprofit-badge" data-aos="fade-up" data-aos-duration="600">
@@ -96,17 +87,11 @@
         </div>
 
         <p class="about-desc-mobile" data-aos="fade-up" data-aos-duration="600">
-          Garden State Speedskating (GSS) offers a year-round speedskating program for beginners
-          to nationally competing athletes in the greater New Jersey, New York metropolitan area,
-          and eastern Pennsylvania area. Our skaters are aged from 5 through 70+.
+          Garden State Speedskating (GSS) is a year-round short track speed skating club serving the greater New Jersey, New York metropolitan, and eastern Pennsylvania regions. We offer programs for skaters of all ages and abilities, with members ranging in age from 5 to over 70.
         </p>
 
         <p class="about-desc-mobile" data-aos="fade-up" data-aos-duration="600">
-          <strong>GSS</strong> was founded in 1978 to foster the growth of speedskating through
-          coaching and instruction for all ages and abilities. Initially called Metropolitan Speed
-          Skating Association, it became Garden State Speed Skating Club in 1992 and is today one
-          of the largest speedskating clubs on the east coast. GSS is a member of MASA, a regional
-          association under US Speedskating ("USS").
+          Founded in 1978 by parents and speed skating enthusiasts, GSS has provided quality coaching, structured training, and a supportive club community for nearly five decades. Originally established as the Metropolitan Speed Skating Association, the club was renamed Garden State Speedskating in 1992 and has since grown into one of the East Coast's most established speed skating organizations. GSS is affiliated with US Speedskating (USS) through the Middle Atlantic Skating Association (MASA), the regional governing body for Connecticut, New Jersey, and southern New York.
         </p>
 
         <div class="nonprofit-badge-mobile" data-aos="fade-up" data-aos-duration="500">

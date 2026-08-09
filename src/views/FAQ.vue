@@ -132,7 +132,7 @@
         <p class="faq-p" style="margin-top:16px;">
           We also offer private coaching sessions, including both one-on-one and small group lessons,
           for skaters looking for more personalized training. See the
-          <router-link to="/schedule" class="faq-link">calendar page</router-link>
+          <router-link to="/calendar" class="faq-link">calendar page</router-link>
           for detailed schedules.
         </p>
       </section>
@@ -147,7 +147,7 @@
           through August. Special training
           <router-link to="/camps" class="faq-link">camp</router-link>
           is usually conducted in the summer and in winter holiday times. See the
-          <router-link to="/schedule" class="faq-link">calendar page</router-link>
+          <router-link to="/calendar" class="faq-link">calendar page</router-link>
           for detailed times.
         </p>
       </section>
@@ -172,7 +172,7 @@
         </div>
         <p class="faq-p">
           Just come to practice and we'll get you started. Look at the
-          <router-link to="/schedule" class="faq-link">Calendar page</router-link>
+          <router-link to="/calendar" class="faq-link">Calendar page</router-link>
           for the time and location of our next practice. Fill out a waiver and US Speedskating
           <a href="#" class="faq-link">1-Day form</a>
           (we pay the $1 for you) and bring it with you. See

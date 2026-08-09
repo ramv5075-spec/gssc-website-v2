@@ -177,7 +177,7 @@ export default {
             { label: "Competitions", to: "/competitions", desc: "Opportunities to perform and compete", icon: CompetitionIcon }
           ]
         },
-        { label: "CALENDAR", to: "/schedule", type: "link" },
+        { label: "CALENDAR", to: "/calendar", type: "link" },
         { label: "FAQ", to: "/faq", type: "link" },
       ],
     };

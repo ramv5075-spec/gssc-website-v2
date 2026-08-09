@@ -57,7 +57,7 @@
           <ul class="bullets" data-aos="fade-up" data-aos-duration="600">
             <li><span class="bullet-dot"></span>Beginners looking to build confidence</li>
             <li><span class="bullet-dot"></span>Intermediate skaters refining techniques</li>
-            <li><span class="bullet-dot"></span>Students preparing for tests or competitions</li>
+            <li><span class="bullet-dot"></span>Skaters preparing for competition at every level</li>
           </ul>
         </div>
       </div>

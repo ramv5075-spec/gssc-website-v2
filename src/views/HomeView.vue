@@ -18,7 +18,7 @@
           <p class="hero-sub">World-class short track training · Ages 5 to 70+</p>
           <div class="hero-btns">
             <router-link to="/memberships" class="btn-join">Join Us</router-link>
-            <router-link to="/schedule" class="btn-cal">View Calendar</router-link>
+            <router-link to="/calendar" class="btn-cal">View Calendar</router-link>
           </div>
         </div>
       </div>
@@ -50,7 +50,7 @@
           </h1>
           <div class="mobile-btns">
             <router-link to="/memberships" class="btn-join">Join Us</router-link>
-            <router-link to="/schedule" class="btn-cal">Calendar</router-link>
+            <router-link to="/calendar" class="btn-cal">Calendar</router-link>
           </div>
         </div>
       </div>

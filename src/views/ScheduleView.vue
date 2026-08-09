@@ -51,7 +51,7 @@
           <p class="cal-sub">All confirmed schedules are displayed below for easy planning.</p>
         </div>
 
-        <!-- Calendar card -->
+        <!-- Combined Calendar — both seasons merged -->
         <div class="calendar-card" data-aos="fade-up" data-aos-duration="700">
 
           <div class="calendar-card-header">
@@ -64,7 +64,7 @@
 
           <div class="calendar-wrapper">
             <iframe
-              src="https://calendar.google.com/calendar/embed?src=sn0tc6fdj9t3j9deo0g5rgis4o%40group.calendar.google.com&ctz=America%2FNew_York"
+              src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&src=Y19kNjI2MzE4Mjc3ODA3MmFlMTE1OTEyOTI0ZDVlODY0NDJiOGRkYTE4MTc3M2FlYjg0MTAyZTBmMjY2NzQ2NjE2QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=c24wdGM2ZmRqOXQzajlkZW8wZzVyZ2lzNG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%237cb342&color=%233f51b5"
               style="border:0;"
               frameborder="0"
               scrolling="no"

@@ -2,69 +2,114 @@
   <div class="membership-container">
 
     <p class="intro-text">
-      We offer world class short track speedskating training to beginners through advanced
-      speed skaters ages 5 and up. Short-track speedskating can be learned at any age,
-      regardless of experience. Hockey, inline or figure skating experience is helpful but not
-      required. Our members include 5 year old aspiring tiny tots to 70+ year young multiple
-      national records holder. Joining is easy, just follow these basic first steps:
+      We welcome skaters ages 5 and up who are interested in short track speedskating. Most new members
+      begin with a Learn to Skate background (typically Basic Skills Level 3 or above), although skaters
+      with hockey, figure skating, or inline skating experience are equally welcome. If you're unsure
+      whether you're ready, just reach out—we're happy to help.
     </p>
+
+    <p class="intro-text">Getting started is easy:</p>
 
     <div class="steps">
 
-      <p class="step">
-        <strong>1. Contact <a href="mailto:info@gardenstatespeedskating.com" class="green-link">info@gardenstatespeedskating.com</a> to let us know you are coming down preferably</strong>
-      </p>
+      <!-- STEP 1 -->
+      <div class="step-block">
+        <div class="step-heading">
+          <div class="step-num">Step 1</div>
+          <h3 class="step-title">Schedule a Tryout</h3>
+        </div>
 
-      <p class="step">
-        <strong>2. "Come &amp; Try It" with us in any of our ice sessions (See <router-link to="/schedule" class="green-link">CALENDAR</router-link>). The first two sessions are on us!</strong>
-      </p>
+        <p class="body-text">
+          Email <a href="mailto:info@gardenstatespeedskating.com" class="green-link">info@gardenstatespeedskating.com</a>
+          to let us know you're interested. <strong>Your first session is on us!</strong>
+        </p>
 
-      <p class="body-text">
-        Upon receiving your Tryout request, we will email you to confirm your tryout schedule along with
-        detail instructions for you to prepare for the first tryout session. IMPORTANT – Please read,
-        complete and sign the following two forms online prior to your tryout session:
-        <a href="https://y7sbgui6.forms.app/uss-1-day-1-dollar" target="_blank" rel="noopener noreferrer" class="green-link">USS 1-Day-1-Dollar form,</a> and
-        <a href="https://y7sbgui6.forms.app/gss-release-and-waiver-form" target="_blank" rel="noopener noreferrer" class="green-link">GSS waiver form</a>
-      </p>
+        <p class="body-text">
+          Once we receive your inquiry, we'll help schedule your tryout during one of our regular training
+          sessions (see <router-link to="/calendar" class="green-link">Calendar</router-link>) and send you
+          everything you need to prepare, including arrival instructions and what to expect.
+        </p>
 
-      <p class="step"><strong>3. Become a member of the following organizations:</strong></p>
+        <p class="body-text">Before your tryout, please complete the following online forms:</p>
 
-      <ul class="org-list">
-        <li>
-          <strong>US Speedskating ("USS") – You are Team USA.</strong>
-          <a href="https://usspeedskating.sport80.com/login" target="_blank" rel="noopener noreferrer" class="green-link"> Click here to register online.</a>
-        </li>
-        <li>
-          <strong>Middle Atlantic Speedskating Association ("MASA") – our regional speed skating
-          association. MASA membership is handled by GSS club, no action from members is required.</strong>
-        </li>
-        <li>
-          <strong>Garden State Speedskating ("GSS"):</strong>
-          <ul class="sub-list">
-            <li>Read and sign the <a href="https://y7sbgui6.forms.app/gss-release-and-waiver-form" target="_blank" rel="noopener noreferrer" class="green-link">GSSC waiver form</a>.</li>
-            <li>We will help you to select training plans, and acquire your speed skating gears.</li>
-          </ul>
-        </li>
-      </ul>
+        <ul class="org-list">
+          <li>
+            <a href="https://y7sbgui6.forms.app/uss-1-day-1-dollar" target="_blank" rel="noopener noreferrer" class="green-link">
+              USS One-Day / One-Dollar Membership
+            </a>
+          </li>
+          <li>
+            <a href="https://y7sbgui6.forms.app/gss-release-and-waiver-form" target="_blank" rel="noopener noreferrer" class="green-link">
+              GSS Liability Waiver
+            </a>
+          </li>
+        </ul>
+      </div>
 
-      <p class="step">
-        <strong>4. Browse <router-link to="/faq" class="green-link">FAQs</router-link> for more information about the sports. Get on the ice and have fun!</strong>
-      </p>
+      <!-- STEP 2 -->
+      <div class="step-block">
+        <div class="step-heading">
+          <div class="step-num">Step 2</div>
+          <h3 class="step-title">Join the Club</h3>
+        </div>
+
+        <p class="body-text">
+          After your tryout, we'll help you choose the training plan that's right for you and guide you
+          through the registration process.
+        </p>
+
+        <p class="body-text">
+          New members are also eligible for our special <strong>10-Session Introductory Package</strong>—be
+          sure to ask us for details!
+        </p>
+
+        <p class="body-text">You'll then become a member of:</p>
+
+        <ul class="org-list">
+          <li>
+            <span >U.S. Speedskating (USS)</span> —
+            Your national governing body for the sport and your membership in Team USA.
+            <a href="https://usspeedskating.sport80.com/login" target="_blank" rel="noopener noreferrer" class="green-link">Register online through USS</a>.
+          </li>
+          <li>
+            <span>Middle Atlantic Speedskating Association (MASA)</span> —
+            Our regional speedskating association. MASA registration is handled by GSS, so no additional action is required.
+          </li>
+          <li>
+            <span>Garden State Speedskating Club (GSS)</span> —
+            We'll help you select the training program that's right for you and provide guidance on purchasing the appropriate equipment as your skating journey progresses.
+          </li>
+        </ul>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step-block">
+        <div class="step-heading">
+          <div class="step-num">Step 3</div>
+          <h3 class="step-title">Enjoy the Journey</h3>
+        </div>
+
+        <p class="body-text">
+          Browse our <router-link to="/faq" class="green-link">Frequently Asked Questions</router-link>
+          to learn more about the sport, then get on the ice, make new friends, and enjoy the exciting
+          journey of short track speedskating!
+        </p>
+      </div>
 
     </div>
 
+    <!-- GUEST SKATERS -->
     <div class="notice">
-      <p>
-        <strong>* Membership to these organization is required so that our club insurance covers you while you
-        are skating and participating our practices. All GSS members must present valid membership
-        information before you can step on ice to skate.</strong>
+      <div class="notice-title">Guest Skaters Welcome</div>
+      <p class="body-text">
+        Visiting from another club or interested in practicing with us? Guest skaters are always welcome.
       </p>
-      <p>USS membership starts on 7/1 each year.</p>
-      <p>GSS membership cycle runs from 9/1 to 8/31, Fall/Winter season from Sept-March,</p>
-      <p>Spring/Summer season from April-August.</p>
-      <p><strong>* GSS always welcomes guest skaters to visit us and practice with us.</strong></p>
-      <p>Please contact us at <a href="mailto:info@gardenstatespeedskating.com" class="green-link italic"><strong>info@gardenstatespeedskating.com</strong></a></p>
-      <p>🛒 Looking for skating equipment? <a href="https://gardenstateracing.com" target="_blank" rel="noopener noreferrer" class="green-link">Visit Garden State Racing</a></p>
+      <p class="body-text">
+        For any questions, please contact us at
+        <a href="mailto:info@gardenstatespeedskating.com" class="green-link italic">
+          <strong>info@gardenstatespeedskating.com</strong>
+        </a>
+      </p>
     </div>
 
   </div>
@@ -88,27 +133,77 @@ export default {
 .intro-text {
   font-size: 17px;
   line-height: 1.75;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   color: #1a1a1a;
 }
 
+/* STEP BLOCK */
 .steps {
-  margin-bottom: 32px;
+  margin-bottom: 40px;
 }
 
-.step {
-  font-size: 17px;
-  line-height: 1.75;
-  margin-bottom: 8px;
+.step-block {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e8f5e0;
+}
+
+.step-block:last-child {
+  border-bottom: none;
+  margin-bottom: 16px;
+  padding-bottom: 0;
+}
+
+.step-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.step-num {
+  background: #1B5E20;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
+
+.step-title {
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
 }
 
 .body-text {
   font-size: 17px;
   line-height: 1.75;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
   color: #1a1a1a;
 }
 
+/* ORG BLOCKS */
+.org-block {
+  margin-bottom: 20px;
+  padding-left: 16px;
+  border-left: 3px solid #6ab446;
+}
+
+.org-name {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1B5E20;
+  margin-bottom: 6px;
+}
+
+/* LIST */
 .org-list {
   list-style: disc;
   padding-left: 32px;
@@ -118,32 +213,27 @@ export default {
 .org-list li {
   font-size: 17px;
   line-height: 1.75;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
-.sub-list {
-  list-style: disc;
-  padding-left: 24px;
-  margin-top: 6px;
-}
-
-.sub-list li {
-  font-size: 17px;
-  line-height: 1.75;
-  margin-bottom: 4px;
-}
-
+/* NOTICE */
 .notice {
-  margin-top: 32px;
-  font-size: 17px;
-  line-height: 1.75;
-  color: #1a1a1a;
+  background: #f3fae8;
+  border: 1px solid #c8e6a0;
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-top: 4px;
 }
 
-.notice p {
-  margin-bottom: 4px;
+.notice-title {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1B5E20;
+  margin-bottom: 12px;
 }
 
+/* LINKS */
 .green-link {
   color: #6ab446;
   text-decoration: none;
@@ -152,24 +242,22 @@ export default {
 
 .green-link:hover {
   text-decoration: underline;
+  color: #1B5E20;
 }
 
-.italic {
-  font-style: italic;
-}
+.italic { font-style: italic; }
 
+/* MOBILE */
 @media (max-width: 768px) {
-  .membership-container {
-    padding: 24px 16px;
-  }
+  .membership-container { padding: 24px 16px; }
 
   .intro-text,
-  .step,
   .body-text,
-  .org-list li,
-  .sub-list li,
-  .notice {
-    font-size: 15px;
-  }
+  .org-list li { font-size: 15px; }
+
+  .step-title { font-size: 18px; }
+  .org-name { font-size: 15px; }
+  .step-block { margin-bottom: 28px; padding-bottom: 28px; }
+  .notice { padding: 18px 16px; }
 }
 </style>

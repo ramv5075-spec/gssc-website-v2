@@ -22,7 +22,7 @@
         <nav class="footer-menu">
           <a href="/">Home</a>
           <a href="/memberships">Join Us</a>
-          <a href="/schedule">Calendar</a>
+          <a href="/calendar">Calendar</a>
           <a href="/faq">FAQ</a>
           <a href="/camps">Camps</a>
           <a href="/competitions">Competitions</a>
